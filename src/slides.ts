@@ -2,10 +2,10 @@ import { Play } from 'lucide';
 import { deck, type Photo, type Slide } from './content';
 import { h, icon, s } from './dom';
 
-/** Pinta "360" en cian cuando aparece pegado a "Tec" (Tec360). */
+/** Pinta "360" en cian cuando aparece pegado a "Tec" o "TEC" (Tec360, TEC360). */
 function brandify(text: string): (Node | string)[] {
   const out: (Node | string)[] = [];
-  const re = /(Tec)(360)/g;
+  const re = /(Tec|TEC)(360)/g;
   let last = 0;
   let m: RegExpExecArray | null;
   while ((m = re.exec(text))) {

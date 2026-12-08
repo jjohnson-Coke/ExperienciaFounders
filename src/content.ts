@@ -91,7 +91,7 @@ export const slides: Slide[] = [
     kind: 'cover',
     glow: 'right',
     eyebrow: 'Experiencia primeros aprendedores',
-    title: ['Founders', 'Tec360'],
+    title: ['Founders', 'TEC360'],
     subtitle: 'Aprendedores reconocidos por su lealtad',
   },
 

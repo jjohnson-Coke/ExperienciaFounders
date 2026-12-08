@@ -3,6 +3,8 @@
   "$schema": "./node_modules/wrangler/config-schema.json",
   "name": "experienciafounders",
   "compatibility_date": "2026-12-08",
+  // Wrangler genera dist/ antes de desplegar, aunque el panel no tenga "Build command".
+  "build": { "command": "npm run build" },
   "assets": {
     "directory": "./dist",
     "not_found_handling": "single-page-application"

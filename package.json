@@ -1,5 +1,5 @@
 {
-  "name": "founders-tec360",
+  "name": "experiencia-founders",
   "version": "1.0.0",
   "description": "Founders Tec360 · La experiencia de los primeros aprendedores",
   "scripts": {
@@ -7,13 +7,16 @@
     "build": "npm run typecheck && npm run spell && vite build",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
-    "spell": "cspell --no-progress \"src/**/*.{ts,css}\" index.html README.md"
+    "spell": "cspell --no-progress \"src/**/*.{ts,css}\" index.html README.md wrangler.jsonc",
+    "deploy": "npm run build && wrangler deploy",
+    "cf:dev": "npm run build && wrangler dev"
   },
   "devDependencies": {
     "@cspell/dict-es-es": "^3.0.9",
     "cspell": "^10.7.0",
     "typescript": "^7.0.2",
-    "vite": "^8.4.2"
+    "vite": "^8.4.2",
+    "wrangler": "^4.171.1"
   },
   "dependencies": {
     "@fontsource/outfit": "^5.3.1",
@@ -21,5 +24,8 @@
     "lucide": "^1.89.0"
   },
   "private": true,
-  "type": "module"
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  }
 }

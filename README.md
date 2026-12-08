@@ -29,3 +29,26 @@ npm run preview  # sirve dist/ en http://localhost:4173
 - `src/style.css`: sistema visual Tec360.
 - `public/img/`: fotos del kit ya tratadas (sin logos ajenos a Tec360).
 - `scripts/limpiar-fotos.py`: retoque usado para quitar logos y aplicar la marca Tec360.
+
+## Despliegue en Cloudflare
+
+El proyecto ya trae `wrangler.jsonc` (Workers con assets estáticos), `.node-version` (Node 22) y `public/_headers` (caché y cabeceras de seguridad).
+
+Desde el panel de Cloudflare: **Workers & Pages → Create → Import a repository**, elige este repositorio y usa:
+
+| Campo | Valor |
+| --- | --- |
+| Build command | `npm run build` |
+| Deploy command | `npx wrangler deploy` |
+| Root directory | `/` |
+
+Si prefieres un proyecto de **Pages**: build command `npm run build` y carpeta de salida `dist`.
+
+Desde la terminal, con una cuenta de Cloudflare:
+
+```bash
+npx wrangler login
+npm run deploy
+```
+
+Para probar localmente con el mismo motor de Cloudflare: `npm run cf:dev`.

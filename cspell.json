@@ -1,0 +1,64 @@
+{
+  "$schema": "https://raw.githubusercontent.com/streetsidesoftware/cspell/main/cspell.schema.json",
+  "version": "0.2",
+  "import": [
+    "@cspell/dict-es-es/cspell-ext.json"
+  ],
+  "language": "es,en",
+  "words": [
+    "Tec360",
+    "Tec",
+    "TEC",
+    "Founders",
+    "Founder",
+    "NFC",
+    "QR",
+    "landing",
+    "aprendedor",
+    "aprendedores",
+    "Aprendedor",
+    "storytelling",
+    "Garza",
+    "cian",
+    "Journey",
+    "Ambassador",
+    "espaciadora",
+    "subcarpeta"
+  ],
+  "ignorePaths": [
+    "node_modules",
+    "dist",
+    "public",
+    "package-lock.json"
+  ],
+  "ignoreRegExpList": [
+    "/data:image[^\")]+/g",
+    "/#[0-9a-fA-F]{3,8}\\b/g"
+  ],
+  "overrides": [
+    {
+      "filename": "src/content.ts",
+      "language": "es",
+      "ignoreRegExpList": [
+        "/^\\s*(?:import|export|const|type|interface|from)\\b.*$/gm",
+        "/^\\s*[A-Za-z]+\\??:/gm",
+        "/\\b(?:kind|glow|icon|objectIcon|photo|src|alt|img|IconNode|BASE_URL|env|meta|first|second)\\b/g",
+        "/\\b[A-Z][a-z]+[A-Z][A-Za-z0-9]*\\b/g",
+        "/'(?:cover|cards|roadmap|video|kit|table|closing|right|left|center)'/g",
+        "/\\b[a-z-]+\\.jpg\\b/g",
+        "/^\\s*\\|.*$/gm",
+        "/\\b(?:Anchor|Award|Link|Medal|Nfc|Pin|Route|Shirt|Glow|Card|Photo|Chip|Row|Slide|string|import|deck|slides|ui|documentTitle|logo|fullscreenEnter|fullscreenExit|goTo|play|title|text|eyebrow|subtitle|steps|points|caption|poster|chips|label|rows|object|experience|lucide|cards|kind)\\b/g"
+      ]
+    }
+  ],
+  "dictionaryDefinitions": [
+    {
+      "name": "codigo",
+      "path": "./cspell-codigo.txt",
+      "addWords": false
+    }
+  ],
+  "dictionaries": [
+    "codigo"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "founders-tec360",
+  "version": "1.0.0",
+  "description": "Founders Tec360 · La experiencia de los primeros aprendedores",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run typecheck && npm run spell && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "spell": "cspell --no-progress \"src/**/*.{ts,css}\" index.html README.md"
+  },
+  "devDependencies": {
+    "@cspell/dict-es-es": "^3.0.9",
+    "cspell": "^10.7.0",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2"
+  },
+  "dependencies": {
+    "@fontsource/outfit": "^5.3.1",
+    "gsap": "^3.15.1",
+    "lucide": "^1.89.0"
+  },
+  "private": true,
+  "type": "module"
+}
